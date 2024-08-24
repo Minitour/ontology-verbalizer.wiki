@@ -1,6 +1,6 @@
 
-The below algorithm, describes how the CNL tree is constructed. The starting node represents the input concept or the starting position.
-This initial node is then expanded (linked) with additional nodes, based on the traversal. After the construction is completed, traversing the constructed node results in the verbalized output.
+The below algorithm (Algorithm 1), describes how the CNL tree is constructed. The starting node represents the input concept or the starting position.
+This initial node is then expanded (linked) with additional nodes, based on the traversal. After the construction is completed, traversing the constructed node (Algorithm 2) results in the verbalized output.
 
 ## Algorithm 1: Construct CNL Tree
 
