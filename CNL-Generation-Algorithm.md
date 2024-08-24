@@ -2,7 +2,7 @@
 The below algorithm, describes how the CNL tree is constructed. The starting node represents the input concept or the starting position.
 This initial node is then expanded (linked) with additional nodes, based on the traversal. After the construction is completed, traversing the constructed node results in the verbalized output.
 
-### Algorithm 1: Construct CNL Tree
+## Algorithm 1: Construct CNL Tree
 
 1: **procedure** `build_cnl_tree`(`start_node`, `vocabulary`, `collected_triples`, `instance_stats`)  
 2: &nbsp;&nbsp;&nbsp;&nbsp;**sparql_query** ← **build** SPARQL query for `start_node`'s path  
@@ -49,7 +49,7 @@ This initial node is then expanded (linked) with additional nodes, based on the 
 37: **end procedure**
 
 
-### Algorithm 2: Verbalize Node
+## Algorithm 2: Verbalize Node
 
 1: **procedure** `verbalize`
 2: &nbsp;&nbsp;&nbsp;&nbsp;**sentences** ← **create** empty list  
