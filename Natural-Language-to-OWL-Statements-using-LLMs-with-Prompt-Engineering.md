@@ -42,6 +42,7 @@ ObjectMaxCardinality(1 :madeFrom)))
 </code></pre>
 ---
 <h3>Experiments</h3>
+<h4>Example 1: People</h4>
 <p>
     We conversed with the model using follow-up prompts that included nothing but natural text we wished to convert into OWL statements. For the sentence - <em>Any man who owns a bike and does not own a car is liked by Mary</em>, the model responded with the following result, which was not valid in OWL:
 </p>
@@ -50,9 +51,9 @@ ObjectMaxCardinality(1 :madeFrom)))
 <p>
     This issue of having incorrect syntax output has been observed in several other responses.
 </p>
-
+<h4>Example 2: Marine Biology</h4>
 <p>
-    On the other hand, for the following paragraph, from the domain of oceanography, the model successfully generated a valid response that is partially correct. For simplification, the model response is also presented in Protege in Figure 1.
+On the other hand, for the following paragraph, from the domain of oceanography, the model successfully generated a valid response that is partially correct. For simplification, the model response is also presented in Protege in Figure 1.
 </p>
 
 <pre><code class="language-text">Phytoplankton, also known as microalgae, are similar to terrestrial plants in that they contain chlorophyll and require sunlight in order to live and grow. Most phytoplankton are buoyant and float in the upper part of the ocean, where sunlight penetrates the water. Phytoplankton also require inorganic nutrients such as nitrates, phosphates, and sulfur which they convert into proteins, fats, and carbohydrates.</code></pre>
@@ -79,6 +80,7 @@ SubClassOf(:Phytoplankton ObjectIntersectionOf(
 <img src="https://github.com/user-attachments/assets/035a3e86-e2cd-4e87-addd-85fc486f45e0" alt="Description of Image" width="600">
 
 ---
+<h4>Example 3: Cancer-Related Fatigue Treatment Guideline</h4>
 <p>
 Another example from the domain of patient care, specifically a medical guideline, the model is able to extract some of the classes but exhibits a major weakness of being too literal in the resulting response. When examining the output, the response can be read in plain English. This, however, comes as no surprise, being that the model is not trained on modeling ontologies, despite providing some examples in the initial prompt. A comparison is presented in Figure 3.
 </p>
@@ -131,7 +133,7 @@ Another example from the domain of patient care, specifically a medical guidelin
 </table>
 
 ---
-
+<h4>Example 4: Chiropractic Care of Special Populations</h4>
 <p>
 Finally, another response from the model, based on input from a book named <em>Chiropractic Care of Special Populations</em> that explores tailored approaches in chiropractic treatment for distinct demographic groups, addressing unique needs and considerations for optimal health outcomes. The input describes the potential demographic of children that may have been exposed to lead, and although this was not stated explicitly in the prompt, the model was able to assign the proper class name - <em>ChildsWithPotentialLeadExposure</em>.
 </p>
