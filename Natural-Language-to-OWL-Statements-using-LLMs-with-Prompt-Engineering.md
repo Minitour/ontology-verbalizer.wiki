@@ -1,4 +1,4 @@
-<h2>Natural Language to OWL Statements using LLMs with Prompt Engineering</h2>
+
 <p>
 In this section, we focus on work done in an attempt to translate natural text into OWL statements. The task of axiom extractions is one of the most neglected areas of research when it comes to ontology learning. This is because axioms do not appear in natural language in the form of triples in most cases, but rather as complex statements. For example, consider the following statement:
 </p>
